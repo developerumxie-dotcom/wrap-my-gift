@@ -73,6 +73,9 @@ to{opacity:1;transform:none}
 .step.on{background:#7A2E3E;color:#fff}
 .step.on .stepsub{color:#F4D9DD}
 .stepsub{color:#7A5A60}
+.site-credit{padding:0 24px 20px;text-align:center;color:#F0C9CF;font:400 12px Poppins,sans-serif}
+.site-credit a{color:#fff;text-decoration:none}
+.site-credit a:hover{text-decoration:underline}
 
 /* Anchor links stop below the sticky header */
 [id]{scroll-margin-top:96px}

@@ -1,0 +1,128 @@
+/* Wrap My Gift by Sadia — Gift Wrapping & Personalised Hampers in Raipur
+   All page styles. Colours, fonts and hover effects live here; most layout is inline in index.html. */
+
+body{margin:0;background:#FBF4F1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+a{color:#7A2E3E}
+a:hover{color:#5A1F2C}
+.serif{font-family:'Playfair Display',Georgia,serif}
+.script{font-family:'Great Vibes',cursive}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;font:500 15px Poppins,sans-serif;text-decoration:none;cursor:pointer;border:0;transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:#7A2E3E;color:#fff;box-shadow:0 10px 24px -12px rgba(122,46,62,.7)}
+.btn-primary:hover{background:#5F2231;color:#fff;box-shadow:0 14px 28px -12px rgba(122,46,62,.8)}
+.btn-ghost{background:transparent;color:#7A2E3E;border:1.5px solid #E3C2C6}
+.btn-ghost:hover{background:#fff;color:#5F2231}
+.navlink{color:#3E1A24;text-decoration:none;font-size:14px;padding:10px 4px;border-bottom:2px solid transparent;transition:border-color .2s}
+.navlink:hover{color:#7A2E3E;border-color:#E3A9B1}
+.desk{display:flex}
+.mob{display:none}
+@media (max-width:900px){.desk{display:none}
+.mob{display:inline-flex}
+}
+.chip{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:96px;padding:14px 10px;border-radius:18px;background:#fff;border:1.5px solid #F1DCDD;color:#5A2A35;font:500 13px Poppins,sans-serif;cursor:pointer;transition:all .2s ease}
+.chip:hover{border-color:#D99AA4;transform:translateY(-3px);box-shadow:0 12px 24px -16px rgba(122,46,62,.5)}
+.chip.on{background:#7A2E3E;color:#fff;border-color:#7A2E3E}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;border:1.5px solid #EBD3D5;color:#5A2A35;font:500 13px Poppins,sans-serif;cursor:pointer;transition:all .18s ease}
+.pill:hover{border-color:#C98592}
+.pill.on{background:#7A2E3E;border-color:#7A2E3E;color:#fff}
+.card{background:#fff;border-radius:22px;overflow:hidden;border:1px solid #F2E1E2;transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 40px -24px rgba(122,46,62,.45)}
+.card img{transition:transform .5s ease}
+.card:hover img{transform:scale(1.05)}
+.gimg{position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in;border:0;padding:0;background:#f3e3e3;display:block;width:100%}
+.gimg img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gimg:hover img{transform:scale(1.07)}
+.gcap{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;color:#fff;font:500 13px Poppins,sans-serif;text-align:left;background:linear-gradient(transparent,rgba(62,26,36,.75));opacity:0;transition:opacity .25s}
+.gimg:hover .gcap{opacity:1}
+.sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1.5px #E6CDD0;cursor:pointer;transition:box-shadow .2s,transform .2s;padding:0}
+.sw:hover{transform:scale(1.08)}
+.sw.on{box-shadow:0 0 0 3px #7A2E3E}
+.sw-blush{background:linear-gradient(135deg,#F6C9CF,#E79AA6)}
+.sw-burgundy{background:linear-gradient(135deg,#8E3346,#5A1F2C)}
+.sw-ivory{background:linear-gradient(135deg,#FFF8EC 50%,#D1A65B 50%)}
+.sw-floral{background:radial-gradient(circle at 30% 30%,#E7889A 0 18%,transparent 19%),radial-gradient(circle at 70% 65%,#D46A7E 0 16%,transparent 17%),#FBE9EA}
+.field{width:100%;min-height:48px;padding:12px 16px;border-radius:14px;border:1.5px solid #EBD3D5;background:#fff;font:400 14px Poppins,sans-serif;color:#3E1A24;outline:none;transition:border-color .2s,box-shadow .2s}
+.field:focus{border-color:#B65A6C;box-shadow:0 0 0 4px rgba(182,90,108,.15)}
+.lbl{font:600 13px Poppins,sans-serif;color:#5A2A35;letter-spacing:.02em}
+.iconbtn{width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#fff;border:1.5px solid #EBD3D5;color:#7A2E3E;cursor:pointer;transition:all .2s}
+.iconbtn:hover{background:#7A2E3E;color:#fff;border-color:#7A2E3E}
+.dot{width:10px;height:10px;border-radius:50%;background:#E8C9CD;border:0;cursor:pointer;padding:0;transition:all .2s}
+.dot.on{width:28px;border-radius:6px;background:#7A2E3E}
+.faq{background:#fff;border:1px solid #F0DCDE;border-radius:16px;overflow:hidden}
+.faqq{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:16px 22px;background:none;border:0;cursor:pointer;font:500 15px Poppins,sans-serif;color:#3E1A24;text-align:left}
+.chev{transition:transform .25s}
+.chev.on{transform:rotate(45deg)}
+.fab{position:fixed;right:22px;bottom:22px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.35);animation:pulse 2.4s infinite}
+.fab:hover{color:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}
+70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}
+100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}
+to{opacity:1;transform:none}
+}
+@keyframes floaty{0%,100%{transform:translateY(0)}
+50%{transform:translateY(-8px)}
+}
+.rise{animation:rise .8s ease both}
+.floaty{animation:floaty 5s ease-in-out infinite}
+.step{background:#fff;border:1px solid #F0DCDE;border-radius:20px;padding:24px;transition:all .25s;cursor:pointer;text-align:left;font-family:Poppins,sans-serif;color:#3E1A24}
+.step:hover,.step.on{border-color:#C98592;box-shadow:0 18px 32px -24px rgba(122,46,62,.6);transform:translateY(-4px)}
+.step.on{background:#7A2E3E;color:#fff}
+.step.on .stepsub{color:#F4D9DD}
+.stepsub{color:#7A5A60}
+
+/* Anchor links stop below the sticky header */
+[id]{scroll-margin-top:96px}
+/* Desktop vs mobile header items */
+@media (min-width:901px){.mob{display:none!important}}
+@media (max-width:900px){.desk{display:none!important}}
+
+/* ===== Responsive layer: full-width layout, sticky header, swipe cards ===== */
+:root{--gut:clamp(16px,4vw,56px)}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+#app>div>header{position:sticky!important;top:0;z-index:50}
+img{max-width:100%}
+button,a{-webkit-tap-highlight-color:transparent}
+.swipe{scrollbar-width:none}
+.swipe::-webkit-scrollbar{display:none}
+
+/* Tablet: card rows become one swipeable line (no orphan cards) */
+@media (max-width:1024px){
+  h1,h2{text-wrap:balance}
+  .swipe{
+    display:flex!important;flex-wrap:nowrap!important;
+    overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+    margin-left:calc(var(--gut)*-1)!important;margin-right:calc(var(--gut)*-1)!important;
+    padding:4px var(--gut) 16px!important;scroll-padding-inline:var(--gut);
+  }
+  .swipe>*{flex:0 0 calc((100% - 32px)/2.3)!important;scroll-snap-align:start}
+  .swipe.swipe-md>*{flex:0 0 calc((100% - 48px)/3.3)!important}
+  .swipe.swipe-sm>*{flex:0 0 auto!important;min-width:130px}
+  .grid2m{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .qgrid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .qgrid>:first-child{grid-column:1/-1!important}
+  .qgrid>:last-child{grid-column:1/-1}
+  .itin-side{min-height:460px!important}
+  [role=tablist]{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));align-self:stretch!important}
+  [role=tablist] .tab{justify-content:center;padding:0 8px}
+}
+
+/* Phones: one-row swipe carousels instead of long stacked lists */
+@media (max-width:760px){
+  .swipe{gap:14px!important}
+  .swipe>*{flex:0 0 82%!important;max-width:360px;scroll-snap-align:start;scroll-snap-stop:always}
+  .swipe.swipe-md>*{flex:0 0 68%!important}
+  .swipe.swipe-sm>*{flex:0 0 auto!important;min-width:116px;max-width:none}
+  .grid2m{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important}
+  header a[href="#top"] img{height:44px!important}
+  .floaty,.bob{left:12px!important}
+  aside{position:static!important}
+  h1{letter-spacing:-.01em}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:760px){#top img{height:300px!important;border-radius:24px!important}#top{padding-top:0}}

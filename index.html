@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wrap My Gift by Sadia — Gift Wrapping & Personalised Hampers in Raipur</title>
+<meta name="description" content="Curated hampers, personalised gifts and elegant gift wrapping for every occasion — crafted with love in Raipur.">
+<meta property="og:title" content="Wrap My Gift by Sadia — Gift Wrapping & Personalised Hampers in Raipur">
+<meta property="og:description" content="Curated hampers, personalised gifts and elegant gift wrapping for every occasion — crafted with love in Raipur.">
+<meta property="og:image" content="img/wmg_hero.webp">
+<meta name="theme-color" content="#7A2E3E">
+<link rel="icon" href="img/wmg_logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,500;1,600&amp;family=Poppins:wght@300;400;500;600&amp;family=Great+Vibes&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/wmg_hero.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app"></div>
+<noscript>Please enable JavaScript to view this website.</noscript>
+
+<!--
+  PAGE MARKUP — edit text, images and sections right here.
+  {{ name }}            shows a value from js/script.js
+  <sc-for list="{{ items }}" as="item">   repeats its content for every item in a list
+  <sc-if value="{{ flag }}">              shows its content only when the value is true
+  onClick="{{ action }}"                  runs an action defined in js/script.js
+-->
+<script type="text/html" id="page-template">
+<div style="min-height: 100vh; background: #FBF4F1; color: #3E1A24; font-family: Poppins, sans-serif; overflow-x: clip">
+
+<!-- NAV -->
+<header style="position: sticky; top: 0; z-index: 30; background: rgba(251,244,241,.88); backdrop-filter: blur(12px); border-bottom: 1px solid #F0DCDE">
+<div style="max-width: 1440px; margin: 0 auto; padding: 12px var(--gut); display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<a href="#top" aria-label="Wrap My Gift by Sadia — home" style="display: flex; align-items: center; text-decoration: none"><img fetchpriority="high" decoding="async" src="img/wmg_logo.png" alt="Wrap My Gift by Sadia" style="height: 54px; width: auto; display: block"></a>
+<nav class="desk" aria-label="Main" style="align-items: center; gap: 26px">
+<a class="navlink" href="#occasions">Occasions</a>
+<a class="navlink" href="#hampers">Hampers</a>
+<a class="navlink" href="#builder">Build a Gift</a>
+<a class="navlink" href="#gallery">Gallery</a>
+<a class="navlink" href="#reviews">Reviews</a>
+<a class="navlink" href="#faq">FAQ</a>
+</nav>
+<div style="display: flex; align-items: center; gap: 10px">
+<a class="btn btn-primary desk" href="{{ waGeneral }}" target="_blank" rel="noopener" style="min-height: 44px; padding: 0 20px; font-size: 14px">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path></svg>
+Order on WhatsApp</a>
+<button class="iconbtn mob" type="button" aria-label="Open menu" aria-expanded="{{ menuOpen }}" onClick="{{ toggleMenu }}">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+</button>
+</div>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<div style="border-top: 1px solid #F0DCDE; background: #FFF9F7; padding: 12px 24px 20px; display: flex; flex-direction: column; gap: 4px">
+<a class="navlink" href="#occasions" onClick="{{ closeMenu }}">Occasions</a>
+<a class="navlink" href="#hampers" onClick="{{ closeMenu }}">Hampers</a>
+<a class="navlink" href="#builder" onClick="{{ closeMenu }}">Build a Gift</a>
+<a class="navlink" href="#gallery" onClick="{{ closeMenu }}">Gallery</a>
+<a class="navlink" href="#reviews" onClick="{{ closeMenu }}">Reviews</a>
+<a class="navlink" href="#faq" onClick="{{ closeMenu }}">FAQ</a>
+<a class="btn btn-primary" href="{{ waGeneral }}" target="_blank" rel="noopener" style="margin-top: 10px">Order on WhatsApp</a>
+</div>
+</sc-if>
+</header>
+
+<!-- HERO -->
+<section id="top" style="background: linear-gradient(180deg,#FBEDEA 0%,#FBF4F1 100%)">
+<div style="max-width: 1440px; margin: 0 auto; padding: 56px var(--gut) 64px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: center">
+<div class="rise" style="display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 12px; letter-spacing: .18em; font-weight: 600; color: #9A3B50">GIFT WRAPPING · PERSONALISED HAMPERS · OCCASION GIFTING</p>
+<h1 class="serif" style="margin: 0; font-size: clamp(40px, 5.4vw, 64px); line-height: 1.05; font-weight: 600; color: #5A1F2C">Every Gift Deserves a <em style="font-weight: 500; color: #9A3B50">Beautiful Story.</em></h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #6B4A52; max-width: 480px">Curated hampers, personalised gifts and elegant wrapping for every occasion — crafted with love from Raipur.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a class="btn btn-primary" href="#builder">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v4H3zM12 8v13M19 12v9H5v-9M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"></path></svg>
+Build Your Gift</a>
+<a class="btn btn-ghost" href="#gallery">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M10 8l6 4-6 4z"></path></svg>
+See Our Work</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 26px; padding-top: 8px">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 13px; color: #6B4A52"><span style="width: 40px; height: 40px; border-radius: 12px; background: #fff; display: flex; align-items: center; justify-content: center; color: #9A3B50"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v4H3zM12 8v13M19 12v9H5v-9"></path></svg></span>Custom &amp; Personalised</div>
+<div style="display: flex; align-items: center; gap: 10px; font-size: 13px; color: #6B4A52"><span style="width: 40px; height: 40px; border-radius: 12px; background: #fff; display: flex; align-items: center; justify-content: center; color: #9A3B50"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12l4 6-10 12L2 9z"></path><path d="M2 9h20"></path></svg></span>Premium Wrapping</div>
+<div style="display: flex; align-items: center; gap: 10px; font-size: 13px; color: #6B4A52"><span style="width: 40px; height: 40px; border-radius: 12px; background: #fff; display: flex; align-items: center; justify-content: center; color: #9A3B50"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"></path></svg></span>Made with Love in Raipur</div>
+</div>
+</div>
+<div style="position: relative">
+<img loading="lazy" decoding="async" src="img/wmg_hero.webp" alt="Pink hamper basket with satin bow, mug, candle and a Special Gift card" style="width: 100%; height: 460px; object-fit: cover; border-radius: 32px; display: block; box-shadow: 0 40px 60px -40px rgba(122,46,62,.6)">
+<div class="floaty" style="position: absolute; left: -14px; bottom: 34px; background: #fff; border-radius: 18px; padding: 14px 18px; display: flex; align-items: center; gap: 12px; box-shadow: 0 20px 40px -20px rgba(62,26,36,.35)">
+<span style="width: 42px; height: 42px; border-radius: 50%; background: #FBE6E8; display: flex; align-items: center; justify-content: center; color: #9A3B50"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"></path></svg></span>
+<div><div style="font-weight: 600; font-size: 14px">Designed just for you</div><div style="font-size: 12px; color: #7A5A60">Preview approved before we wrap</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- OCCASIONS -->
+<section id="occasions" style="max-width: 1440px; margin: 0 auto; padding: 64px var(--gut) 24px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px">
+<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; color: #5A1F2C">Shop by Occasion</h2>
+<p style="margin: 0; color: #7A5A60">Tap an occasion — we'll show the hampers made for it.</p>
+</div>
+<div class="swipe swipe-sm" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 14px">
+<sc-for list="{{ occasions }}" as="o" hint-placeholder-count="8">
+<button type="button" class="chip {{ o.cls }}" aria-pressed="{{ o.on }}" onClick="{{ o.pick }}">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ o.icon }}"></path></svg>
+{{ o.label }}
+</button>
+</sc-for>
+</div>
+</section>
+
+<!-- HAMPERS -->
+<section id="hampers" style="max-width: 1440px; margin: 0 auto; padding: 48px var(--gut) 64px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; color: #5A1F2C">Our Curated Hampers</h2>
+<p style="margin: 0; color: #7A5A60">{{ hamperCaption }}</p>
+</div>
+<sc-if value="{{ hasOcc }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="pill" onClick="{{ clearOcc }}">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+Show all hampers</button>
+</sc-if>
+</div>
+<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px">
+<sc-for list="{{ hampers }}" as="h" hint-placeholder-count="4">
+<article class="card">
+<div style="overflow: hidden; height: 210px; position: relative">
+<img decoding="async" src="{{ h.img }}" alt="{{ h.name }}" style="width: 100%; height: 100%; object-fit: cover; display: block">
+<span style="position: absolute; top: 14px; left: 14px; background: rgba(255,255,255,.92); color: #7A2E3E; font-size: 11px; font-weight: 600; letter-spacing: .06em; padding: 6px 12px; border-radius: 999px">{{ h.tagline }}</span>
+</div>
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 12px; flex: 1">
+<h3 class="serif" style="margin: 0; font-size: 21px; font-weight: 600; color: #4A1F2A">{{ h.name }}</h3>
+<p style="margin: 0; font-size: 14px; color: #7A5A60">{{ h.desc }}</p>
+<button type="button" onClick="{{ h.toggle }}" aria-expanded="{{ h.open }}" style="display: flex; align-items: center; justify-content: space-between; min-height: 44px; padding: 0 14px; border-radius: 12px; background: #FBF1F0; border: 0; cursor: pointer; font: 500 13px Poppins, sans-serif; color: #7A2E3E">What's inside
+<svg class="chev {{ h.chevCls }}" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+</button>
+<sc-if value="{{ h.open }}" hint-placeholder-val="{{ false }}">
+<ul style="margin: 0; padding: 0 0 0 4px; list-style: none; display: flex; flex-direction: column; gap: 6px">
+<sc-for list="{{ h.items }}" as="it" hint-placeholder-count="4">
+<li style="display: flex; gap: 8px; align-items: center; font-size: 13px; color: #5A2A35"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#B65A6C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>{{ it }}</li>
+</sc-for>
+</ul>
+</sc-if>
+<div style="display: flex; gap: 10px; margin-top: auto; padding-top: 4px">
+<a class="btn btn-primary" href="#builder" onClick="{{ h.customise }}" style="flex: 1; padding: 0 14px; font-size: 13px">Customise</a>
+<a class="btn btn-ghost" href="{{ h.wa }}" target="_blank" rel="noopener" aria-label="Enquire about {{ h.name }} on WhatsApp" style="padding: 0 16px; font-size: 13px">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path></svg>
+Enquire</a>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<!-- BUILDER -->
+<section id="builder" style="background: linear-gradient(135deg,#F9E3E3 0%,#FBEFEC 60%,#FBF4F1 100%); border-top: 1px solid #F0DCDE; border-bottom: 1px solid #F0DCDE">
+<div style="max-width: 1440px; margin: 0 auto; padding: 72px var(--gut)">
+<div style="display: flex; flex-direction: column; gap: 10px; margin-bottom: 34px; max-width: 680px">
+<p style="margin: 0; font-size: 12px; letter-spacing: .18em; font-weight: 600; color: #9A3B50">PERSONALISED GIFTING</p>
+<h2 class="serif" style="margin: 0; font-size: clamp(32px, 4vw, 46px); font-weight: 600; color: #5A1F2C">Have a unique gift idea? <em style="font-weight: 500; color: #9A3B50">Build it here.</em></h2>
+<p style="margin: 0; color: #6B4A52; line-height: 1.6">Pick what you like — we'll design a customised hamper or gift wrap around it and share a preview before we wrap.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start">
+
+<div style="flex: 999 1 560px; min-width: 0; background: #fff; border-radius: 28px; padding: clamp(20px, 3vw, 36px); display: flex; flex-direction: column; gap: 28px; border: 1px solid #F0DCDE">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span class="lbl">1 · Occasion</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ occasions }}" as="o" hint-placeholder-count="8">
+<button type="button" class="pill {{ o.bcls }}" aria-pressed="{{ o.bon }}" onClick="{{ o.bpick }}">{{ o.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span class="lbl">2 · Budget</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ budgets }}" as="b" hint-placeholder-count="4">
+<button type="button" class="pill {{ b.cls }}" aria-pressed="{{ b.on }}" onClick="{{ b.pick }}">{{ b.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span class="lbl">3 · What should go inside? <span style="font-weight: 400; color: #8A6A70">(pick any)</span></span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ extras }}" as="x" hint-placeholder-count="10">
+<button type="button" class="pill {{ x.cls }}" aria-pressed="{{ x.on }}" onClick="{{ x.pick }}">
+<sc-if value="{{ x.on }}" hint-placeholder-val="{{ false }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg></sc-if>
+{{ x.label }}</button>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span class="lbl">4 · Wrap style — <span style="font-weight: 500; color: #9A3B50">{{ wrapLabel }}</span></span>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<sc-for list="{{ wraps }}" as="w" hint-placeholder-count="4">
+<button type="button" class="sw sw-{{ w.id }} {{ w.cls }}" aria-label="{{ w.label }}" aria-pressed="{{ w.on }}" onClick="{{ w.pick }}"></button>
+</sc-for>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px">
+<label style="display: flex; flex-direction: column; gap: 8px"><span class="lbl">5 · Name to personalise</span>
+<input class="field" type="text" placeholder="e.g. Aarav" value="{{ name }}" onChange="{{ setName }}" maxlength="30">
+</label>
+<label style="display: flex; flex-direction: column; gap: 8px"><span class="lbl">Needed by</span>
+<input class="field" type="date" value="{{ date }}" onChange="{{ setDate }}">
+</label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px"><span class="lbl" style="display: flex; justify-content: space-between">Message for the card <span style="font-weight: 400; color: #8A6A70">{{ msgCount }}/150</span></span>
+<textarea class="field" rows="3" maxlength="150" placeholder="Write something from the heart…" value="{{ msg }}" onChange="{{ setMsg }}" style="resize: vertical"></textarea>
+</label>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<span class="lbl">6 · Pickup or delivery</span>
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+<sc-for list="{{ modes }}" as="m" hint-placeholder-count="2">
+<button type="button" class="pill {{ m.cls }}" aria-pressed="{{ m.on }}" onClick="{{ m.pick }}">{{ m.label }}</button>
+</sc-for>
+</div>
+</div>
+</div>
+
+<aside style="flex: 1 1 320px; min-width: 0; position: sticky; top: 96px; background: #5A1F2C; color: #fff; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 20px; box-shadow: 0 30px 60px -36px rgba(62,26,36,.8)">
+<div style="display: flex; justify-content: space-between; align-items: center">
+<h3 class="serif" style="margin: 0; font-size: 24px; font-weight: 600">Your gift summary</h3>
+<span style="font-size: 12px; color: #F4D9DD">{{ progressText }}</span>
+</div>
+<div style="height: 8px; background: rgba(255,255,255,.16); border-radius: 999px; overflow: hidden"><div style="height: 100%; width: {{ progressPct }}; background: linear-gradient(90deg,#F4B8C2,#FFE3B3); border-radius: 999px; transition: width .4s ease"></div></div>
+<dl style="margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 12px 16px; font-size: 14px">
+<dt style="color: #F0C9CF">Starting from</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ baseLabel }}</dd>
+<dt style="color: #F0C9CF">Occasion</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ occLabel }}</dd>
+<dt style="color: #F0C9CF">Budget</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ budgetLabel }}</dd>
+<dt style="color: #F0C9CF">Inside</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ extrasLabel }}</dd>
+<dt style="color: #F0C9CF">Wrap</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ wrapLabel }}</dd>
+<dt style="color: #F0C9CF">Name</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ nameLabel }}</dd>
+<dt style="color: #F0C9CF">{{ modeLabel }}</dt><dd style="margin: 0; text-align: right; font-weight: 500">{{ dateLabel }}</dd>
+</dl>
+<sc-if value="{{ hasMsg }}" hint-placeholder-val="{{ false }}">
+<div style="background: #FFF8F2; color: #5A1F2C; border-radius: 16px; padding: 16px 18px; transform: rotate(-1.2deg)">
+<div class="script" style="font-size: 22px; color: #9A3B50">A note for you</div>
+<div style="font-size: 14px; line-height: 1.55; white-space: pre-line">{{ msg }}</div>
+</div>
+</sc-if>
+<a class="btn" href="{{ waBuilder }}" target="_blank" rel="noopener" style="background: #fff; color: #5A1F2C; font-weight: 600">
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path></svg>
+Send my gift idea on WhatsApp</a>
+<button type="button" onClick="{{ resetBuilder }}" style="background: none; border: 0; color: #F0C9CF; font: 500 13px Poppins, sans-serif; cursor: pointer; min-height: 44px; text-decoration: underline">Start over</button>
+</aside>
+</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" style="max-width: 1440px; margin: 0 auto; padding: 72px var(--gut) 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px; margin-bottom: 28px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; color: #5A1F2C">Our Wrapping &amp; Gifting Gallery</h2>
+<p style="margin: 0; color: #7A5A60">Tap any photo to see it up close.</p>
+</div>
+<div role="group" aria-label="Filter gallery" style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{ gtabs }}" as="t" hint-placeholder-count="4">
+<button type="button" class="pill {{ t.cls }}" aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button>
+</sc-for>
+</div>
+</div>
+<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px">
+<sc-for list="{{ gallery }}" as="g" hint-placeholder-count="8">
+<button type="button" class="gimg" onClick="{{ g.open }}" aria-label="View {{ g.title }}" style="height: 220px">
+<img decoding="async" src="{{ g.img }}" alt="{{ g.title }}">
+<span class="gcap">{{ g.title }}</span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section style="max-width: 1440px; margin: 0 auto; padding: 48px var(--gut) 64px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 10px; margin-bottom: 30px">
+<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; color: #5A1F2C">Our Gifting Process</h2>
+<p style="margin: 0; color: #7A5A60">Simple, seamless and hassle-free.</p>
+</div>
+<div class="swipe" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px">
+<sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+<button type="button" class="step {{ s.cls }}" onMouseEnter="{{ s.pick }}" onFocus="{{ s.pick }}" onClick="{{ s.pick }}">
+<div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px">
+<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ s.icon }}"></path></svg>
+<span class="serif" style="font-size: 34px; font-weight: 600; opacity: .35">{{ s.num }}</span>
+</div>
+<div style="font-weight: 600; font-size: 16px; margin-bottom: 6px">{{ s.title }}</div>
+<div class="stepsub" style="font-size: 14px; line-height: 1.55">{{ s.sub }}</div>
+</button>
+</sc-for>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" style="background: #fff; border-top: 1px solid #F3E4E5; border-bottom: 1px solid #F3E4E5">
+<div style="max-width: 900px; margin: 0 auto; padding: 72px var(--gut); text-align: center; display: flex; flex-direction: column; gap: 22px; align-items: center">
+<svg width="44" height="44" viewBox="0 0 24 24" fill="#E8B4BC" aria-hidden="true"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"></path></svg>
+<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; color: #5A1F2C">Loved your gift?</h2>
+<p style="margin: 0; color: #7A5A60; max-width: 560px; line-height: 1.6">Tell us how it went — your words help other families in Raipur find the perfect gift.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center">
+<a class="btn btn-primary" href="{{ waReview }}" target="_blank" rel="noopener">Share your experience</a>
+<a class="btn btn-ghost" href="{{ igUrl }}" target="_blank" rel="noopener">See our work on Instagram</a>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="max-width: 860px; margin: 0 auto; padding: 72px var(--gut)">
+<h2 class="serif" style="margin: 0 0 26px; text-align: center; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600; color: #5A1F2C">Good to know</h2>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
+<div class="faq">
+<button type="button" class="faqq" aria-expanded="{{ f.open }}" onClick="{{ f.toggle }}">{{ f.q }}
+<svg class="chev {{ f.cls }}" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9A3B50" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+</button>
+<sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 0; padding: 0 22px 20px; color: #6B4A52; line-height: 1.65; font-size: 14px">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div>
+</section>
+
+<!-- CTA + FOOTER -->
+<section style="background: #6B2536; color: #fff; position: relative; overflow: hidden">
+<div style="max-width: 1440px; margin: 0 auto; padding: 64px var(--gut); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px; max-width: 560px">
+<h2 class="serif" style="margin: 0; font-size: clamp(30px, 3.6vw, 42px); font-weight: 600">Ready to create a memorable gift?</h2>
+<p style="margin: 0; color: #F4D9DD; line-height: 1.6">From thoughtful hampers to elegant gift wrapping — let's make your occasion extra special.</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a class="btn" href="#builder" style="background: #fff; color: #5A1F2C; font-weight: 600">Build your gift</a>
+<a class="btn" href="{{ waGeneral }}" target="_blank" rel="noopener" style="background: transparent; color: #fff; border: 1.5px solid rgba(255,255,255,.5)">Chat on WhatsApp</a>
+</div>
+</div>
+<div style="border-top: 1px solid rgba(255,255,255,.14)">
+<div style="max-width: 1440px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; font-size: 13px; color: #F0C9CF">
+<span><span class="serif" style="color: #fff; font-weight: 600">Wrap My Gift</span> <span class="script" style="font-size: 17px">by Sadia</span> · Raipur, Chhattisgarh</span>
+<span style="display: flex; gap: 18px"><a href="#hampers" style="color: #F0C9CF">Hampers</a><a href="#gallery" style="color: #F0C9CF">Gallery</a><a href="{{ igUrl }}" target="_blank" rel="noopener" style="color: #F0C9CF">Instagram</a></span>
+</div>
+</div>
+</section>
+
+<a class="fab" href="{{ waGeneral }}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9z"></path><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path></svg>
+</a>
+
+<!-- LIGHTBOX -->
+<sc-if value="{{ lbOpen }}" hint-placeholder-val="{{ false }}">
+<div onClick="{{ closeLb }}" style="position: fixed; inset: 0; z-index: 60; background: rgba(40,14,22,.86); display: flex; align-items: center; justify-content: center; padding: 24px">
+<div onClick="{{ stop }}" style="position: relative; max-width: 900px; width: 100%; display: flex; flex-direction: column; gap: 14px; align-items: center">
+<img decoding="async" src="{{ lbItem.img }}" alt="{{ lbItem.title }}" style="width: 100%; max-height: 72vh; object-fit: contain; border-radius: 20px; display: block">
+<div style="display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 12px; color: #fff">
+<button type="button" class="iconbtn" aria-label="Previous photo" onClick="{{ lbPrev }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg></button>
+<div style="text-align: center"><div class="serif" style="font-size: 22px">{{ lbItem.title }}</div><div style="font-size: 13px; color: #F0C9CF">{{ lbCounter }}</div></div>
+<button type="button" class="iconbtn" aria-label="Next photo" onClick="{{ lbNext }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg></button>
+</div>
+<button type="button" class="iconbtn" aria-label="Close" onClick="{{ closeLb }}" style="position: absolute; top: -10px; right: -10px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"></path></svg></button>
+</div>
+</div>
+</sc-if>
+
+</div>
+</script>
+
+<script src="js/runtime.js" defer></script>
+<script src="js/script.js" defer></script>
+</body>
+</html>

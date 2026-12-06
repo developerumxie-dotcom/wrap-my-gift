@@ -5,8 +5,8 @@
 
 /* ===== SITE SETTINGS — edit these ===== */
 var SITE = {
-  whatsapp: "91XXXXXXXXXX",   // WhatsApp number with country code, digits only (e.g. 919876543210)
-  instagram: "https://instagram.com/",
+  whatsapp: "917067176477",   // WhatsApp number with country code, digits only (e.g. 919876543210)
+  instagram: "",   // e.g. "https://instagram.com/wrapmygiftbysadia" — leave empty to hide Instagram links
 };
 
 /* ===== DATA & LOGIC ===== */
@@ -117,7 +117,7 @@ class Component extends DCLogic {
       toggleMenu: () => this.setState({ menu: !s.menu }),
       closeMenu: () => this.setState({ menu: false }),
       waGeneral: this.wa('Hi Wrap My Gift! I would like to place a gift order.'),
-      igUrl: this.props.instagram ?? 'https://instagram.com/',
+      igUrl: this.props.instagram || '#', hasIg: !!this.props.instagram,
       occasions: occasions,
       hasOcc: !!s.occ,
       clearOcc: () => this.setState({ occ: null }),

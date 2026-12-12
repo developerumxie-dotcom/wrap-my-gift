@@ -44,8 +44,8 @@
 
 <!-- NAV -->
 <header style="position: sticky; top: 0; z-index: 30; background: rgba(251,244,241,.88); backdrop-filter: blur(12px); border-bottom: 1px solid #F0DCDE">
-<div style="max-width: 1440px; margin: 0 auto; padding: 12px var(--gut); display: flex; align-items: center; justify-content: space-between; gap: 20px">
-<a href="#top" aria-label="Wrap My Gift by Sadia — home" style="display: flex; align-items: center; text-decoration: none"><img fetchpriority="high" decoding="async" src="img/wmg_logo.webp" alt="Wrap My Gift by Sadia" style="height: 78px; filter: drop-shadow(0 4px 10px rgba(92,51,37,.18)); width: auto; display: block"></a>
+<div style="max-width: 1440px; margin: 0 auto; padding: 8px var(--gut); display: flex; align-items: center; justify-content: space-between; gap: 20px">
+<a href="#top" aria-label="Wrap My Gift by Sadia — home" style="display: flex; align-items: center; text-decoration: none"><img fetchpriority="high" decoding="async" src="img/wmg_logo.webp" alt="Wrap My Gift by Sadia" style="height: 64px; filter: drop-shadow(0 4px 10px rgba(92,51,37,.18)); width: auto; display: block"></a>
 <nav class="desk" aria-label="Main" style="align-items: center; gap: 26px">
 <a class="navlink" href="#occasions">Occasions</a>
 <a class="navlink" href="#hampers">Hampers</a>
@@ -64,7 +64,7 @@ Order on WhatsApp</a>
 </div>
 </div>
 <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
-<div style="border-top: 1px solid #F0DCDE; background: #FFF9F7; padding: 12px 24px 20px; display: flex; flex-direction: column; gap: 4px">
+<div style="border-top: 1px solid #F0DCDE; background: #FFF9F7; padding: 12px var(--gut) 20px; display: flex; flex-direction: column; gap: 4px">
 <a class="navlink" href="#occasions" onClick="{{ closeMenu }}">Occasions</a>
 <a class="navlink" href="#hampers" onClick="{{ closeMenu }}">Hampers</a>
 <a class="navlink" href="#builder" onClick="{{ closeMenu }}">Build a Gift</a>

@@ -59,11 +59,14 @@ var FAQS = [
   { q: 'Do you deliver outside Raipur?', a: 'We deliver across Raipur. For other cities, message us with the address and date and we will confirm options.' },
   { q: 'Do you take bulk or corporate orders?', a: 'Yes. Share the quantity, budget per gift and branding needs, and we will send you a curated proposal.' }
 ];
+var BULK_EVENTS = ['Wedding Favours', 'Corporate Gifts', 'Festive Bulk', 'Baby Announcements'];
+var BULK_QTYS = ['10–25', '25–50', '50–100', '100+'];
+var BULK_BUDGETS = ['Under ₹800', '₹800–₹1,500', '₹1,500–₹3,000', '₹3,000+'];
 
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { menu: false, occ: null, open: {}, hFast: false, bOcc: null, budget: null, extras: [], wrap: 'blush', name: '', msg: '', date: '', mode: 'Delivery', base: null, bTab: 0, gtab: 'all', lb: -1, step: 0, rev: 0, faq: 0 };
+    this.state = { menu: false, occ: null, open: {}, hFast: false, bOcc: null, budget: null, extras: [], wrap: 'blush', name: '', msg: '', date: '', mode: 'Delivery', base: null, bTab: 0, bulkEvent: 'Wedding Favours', bulkQty: '25–50', bulkBudget: '₹800–₹1,500', bulkNote: '', gtab: 'all', lb: -1, step: 0, rev: 0, faq: 0 };
     this.blank = { bOcc: null, budget: null, extras: [], wrap: 'blush', name: '', msg: '', date: '', mode: 'Delivery', base: null, bTab: 0 };
     this.hmqFloat = 0;
     this.hmqHover = false;
@@ -171,6 +174,13 @@ class Component extends DCLogic {
     if (s.name) lines.push('• Name: ' + s.name);
     if (s.msg) lines.push('• Card message: ' + s.msg);
     lines.push('• ' + (s.mode === 'Pickup' ? 'Pickup' : 'Delivery') + ': ' + fmtDate);
+    var bLines = [
+      'Hi Wrap My Gift! I would like a bulk gifting proposal:',
+      '• Occasion: ' + s.bulkEvent,
+      '• Quantity: ' + s.bulkQty + ' gifts',
+      '• Budget per gift: ' + s.bulkBudget
+    ];
+    if (s.bulkNote.trim()) bLines.push('• Theme / Name: ' + s.bulkNote.trim());
     var gl = s.gtab === 'all' ? GALLERY : GALLERY.filter((g) => g.cat === s.gtab);
     var catMap = { wraps: 'Gift Wraps', hampers: 'Hampers', personal: 'Personalised' };
     var gallery = gl.map((g, i) => ({
@@ -256,6 +266,12 @@ class Component extends DCLogic {
       closeLb: () => this.setState({ lb: -1 }),
       stop: (e) => e.stopPropagation(),
       steps: STEPS.map((st, i) => ({ ...st, cls: s.step === i ? 'on' : '', pick: () => this.setState({ step: i }) })),
+      bulkEvents: BULK_EVENTS.map((ev) => ({ label: ev, on: s.bulkEvent === ev, cls: s.bulkEvent === ev ? 'on' : '', pick: () => this.setState({ bulkEvent: ev }) })),
+      bulkQtys: BULK_QTYS.map((q) => ({ label: q, on: s.bulkQty === q, cls: s.bulkQty === q ? 'on' : '', pick: () => this.setState({ bulkQty: q }) })),
+      bulkBudgets: BULK_BUDGETS.map((b) => ({ label: b, on: s.bulkBudget === b, cls: s.bulkBudget === b ? 'on' : '', pick: () => this.setState({ bulkBudget: b }) })),
+      bulkNote: s.bulkNote,
+      setBulkNote: (e) => this.setState({ bulkNote: e.target.value.slice(0, 80) }),
+      waBulk: this.wa(bLines.join('\n')),
       review: REVIEWS[s.rev],
       waReview: this.wa('Hi Wrap My Gift! I wanted to share my experience:'),
       reviewDots: REVIEWS.map((r, i) => ({ n: i + 1, cls: s.rev === i ? 'on' : '', pick: () => this.setState({ rev: i }) })),

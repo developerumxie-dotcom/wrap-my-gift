@@ -320,7 +320,7 @@ button,a{-webkit-tap-highlight-color:transparent}
 .flist a:hover{color:#fff}
 .foot-bottom{border-top:1px solid rgba(255,255,255,.12)}
 .foot-credit{max-width:1440px;margin:0 auto;padding:16px var(--gut,24px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;font-size:13px;color:#F0C9CF}
-.foot-credit a{color:#FFD9DF;font-weight:700;padding:3px 9px;border-radius:999px;transition:background .2s,color .2s;text-decoration:none}
+.foot-credit a{color:#FFD9DF;font-weight:700;padding:3px 9px;border-radius:999px;transition:background .2s,color .2s;text-decoration:underline;text-underline-offset:3px}
 .foot-credit a:hover{background:#F0C9CF;color:#4A2619}
 @media (max-width:1024px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
 @media (max-width:600px){.fwrap{padding:44px var(--gut) 30px;gap:32px}.fgrid{grid-template-columns:1fr;gap:24px}.foot-credit{flex-direction:column;align-items:flex-start;padding-bottom:96px}}
